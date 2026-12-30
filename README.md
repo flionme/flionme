@@ -1,4 +1,4 @@
-# 김성인 · Java / Spring Boot 백엔드 개발자
+# 김성인
 
 [포트폴리오 · 프로젝트 체험](https://flionme.cloud/)
 
